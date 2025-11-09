@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maple Life — Canadian Lifestyle</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Maple Life — snapshots of Canadian living: nature, food, culture & cozy moments." />
+  <style>
+    :root{--bg:#fff8f2;--accent:#d94f2b;--muted:#6b6b6b;--card:#ffffff}
+    *{box-sizing:border-box}body{font-family:Inter,system-ui,Arial;line-height:1.4;margin:0;background:linear-gradient(180deg,#fff 0%,var(--bg) 100%);color:#222}
+    header{display:flex;align-items:center;justify-content:space-between;padding:20px 32px;background:rgba(255,255,255,0.6);backdrop-filter:blur(6px);position:sticky;top:0;z-index:10;border-bottom:1px solid #eee}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#ffefef,#ffd2c6);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-size:22px}
+    nav a{margin-left:18px;color:#333;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:60px 32px}
+    .hero-text h1{font-size:40px;margin:0 0 12px} .tag{display:inline-block;background:#fff;padding:6px 10px;border-radius:999px;border:1px solid #fee5df;color:var(--accent);font-weight:600;margin-bottom:12px}
+    .lead{color:var(--muted);margin-bottom:18px}
+    .cta{display:inline-block;padding:10px 16px;background:var(--accent);color:#fff;border-radius:10px;text-decoration:none;font-weight:700}
+    .hero-card{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 6px 18px rgba(35,35,35,0.06)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;padding:32px}
+    .post{background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(35,35,35,0.06)}
+    .post img{width:100%;height:160px;object-fit:cover}
+    .post .p-body{padding:14px}
+    .tagline{color:var(--muted);font-size:13px}
+    footer{padding:28px 32px;background:#fff;margin-top:28px;border-top:1px solid #eee}
+    .footer-grid{display:flex;gap:24px;flex-wrap:wrap}
+    .subscribe input{padding:10px 12px;border-radius:10px;border:1px solid #eee;width:220px}
+    .small{font-size:13px;color:var(--muted)}
+    @media (max-width:880px){.hero{grid-template-columns:1fr;padding:28px}.hero-card{margin-top:18px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">🍁</div>
+      <div>
+        <div style="font-weight:700">Maple Life</div>
+        <div style="font-size:13px;color:var(--muted)">Canadian lifestyle • nature • cozy living</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#adventures">Adventures</a>
+      <a href="#food">Food</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <div class="tag">Maple Life</div>
+        <h1>Everyday moments from the heart of Canada</h1>
+        <p class="lead">From coastal sunrises to cozy cabin nights — stories, recipes, and adventures that celebrate Canadian living.</p>
+        <a class="cta" href="#posts">Explore Stories</a>
+
+        <div style="margin-top:22px;display:flex;gap:12px;align-items:center">
+          <div style="display:flex;gap:10px;align-items:center">
+            <img src="https://images.unsplash.com/photo-1499696010183-5d0f8a3a5fda?auto=format&fit=crop&w=80&q=60" alt="mini" style="width:56px;height:56px;border-radius:10px;object-fit:cover">
+            <div>
+              <div style="font-weight:700">Latest: Maple Pancakes</div>
+              <div class="tagline">Cozy breakfast ideas for crisp mornings</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <h3 style="margin-top:0">Featured Guide</h3>
+        <p class="small">The Beginner's Guide to Canadian Hiking — gear, safety tips & top trails to try this season.</p>
+        <div style="margin-top:12px"><a href="#" class="small" style="text-decoration:none;color:var(--accent);font-weight:700">Read the guide →</a></div>
+      </aside>
+    </section>
+
+    <section id="posts" style="padding:0 32px 12px">
+      <h2 style="margin:0 0 16px 0;padding-left:4px">Latest Posts</h2>
+      <div class="grid">
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=60" alt="canoe">
+          <div class="p-body">
+            <div style="font-weight:700">Paddling the Lake District</div>
+            <div class="tagline">A weekend canoe trip near Algonquin Park.</div>
+          </div>
+        </article>
+
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=60" alt="pancakes">
+          <div class="p-body">
+            <div style="font-weight:700">Maple Syrup Pancakes</div>
+            <div class="tagline">A simple recipe for cozy mornings.</div>
+          </div>
+        </article>
+
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?auto=format&fit=crop&w=1200&q=60" alt="northern-lights">
+          <div class="p-body">
+            <div style="font-weight:700">Northern Lights Guide</div>
+            <div class="tagline">When and where to see Aurora Borealis in Canada.</div>
+          </div>
+        </article>
+
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=60" alt="cozy-cabin">
+          <div class="p-body">
+            <div style="font-weight:700">Cabin Weekend Packing List</div>
+            <div class="tagline">Pack light, stay warm — essentials for a northern escape.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="adventures" style="padding:0 32px 32px">
+      <h2 style="margin:0 0 12px 4px">Adventure Picks</h2>
+      <div style="display:flex;gap:16px;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px;background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(35,35,35,0.04)">
+          <h3 style="margin-top:0">Hidden Waterfalls</h3>
+          <p class="small">Short hikes, big rewards. Find the water spots locals love.</p>
+        </div>
+        <div style="flex:1;min-width:260px;background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(35,35,35,0.04)">
+          <h3 style="margin-top:0">Urban Maple</h3>
+          <p class="small">City guides — coffee shops, markets, and winter festivals.</p>
+        </div>
+        <div style="flex:1;min-width:260px;background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(35,35,35,0.04)">
+          <h3 style="margin-top:0">Winter Skills</h3>
+          <p class="small">Staying safe and warm outdoors during snow season.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="padding:0 32px 48px">
+      <h2 style="margin:0 0 12px 4px">Get in touch</h2>
+      <div style="display:flex;gap:18px;flex-wrap:wrap">
+        <form style="flex:1;min-width:280px;background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(35,35,35,0.04)" onsubmit="event.preventDefault();alert('This is a demo form — replace with your backend.');">
+          <label class="small">Name</label>
+          <input type="text" placeholder="Your name" style="width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #eee">
+          <label class="small">Message</label>
+          <textarea placeholder="Say hello" style="width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #eee;height:100px"></textarea>
+          <button style="padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:#fff;font-weight:700">Send</button>
+        </form>
+
+        <div style="flex:1;min-width:240px">
+          <div style="background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(35,35,35,0.04)">
+            <h4 style="margin-top:0">Subscribe</h4>
+            <p class="small">Monthly stories & exclusive guides.</p>
+            <div class="subscribe" style="margin-top:8px">
+              <input placeholder="you@email.com"><button style="margin-left:8px;padding:8px 10px;border-radius:10px;border:0;background:var(--accent);color:#fff;font-weight:700">Join</button>
+            </div>
+            <p class="small" style="margin-top:12px">Follow us: @maplelife</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <strong>Maple Life</strong>
+        <div class="small">© 2025 Maple Life • All rights reserved</div>
+      </div>
+      <div style="margin-left:auto" class="small">Built as a demo single-page site — customize freely.</div>
+    </div>
+  </footer>
+
+</body>
+</html>
